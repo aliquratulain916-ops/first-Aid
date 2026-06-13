@@ -1,0 +1,261 @@
+.cpr-module {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.module-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.module-header h2 {
+  color: #2c3e50;
+  font-size: 2rem;
+}
+
+.module-subtitle {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+}
+
+/* AR Container */
+.ar-container {
+  background: #1a1a1a;
+  border-radius: 10px;
+  height: 800px;
+  margin-bottom: 30px;
+  overflow: hidden;
+  position: relative;
+}
+
+.ar-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.camera-icon {
+  font-size: 80px;
+  margin-bottom: 20px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.btn-ar-start {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  margin: 20px 0;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-ar-start:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.ar-note {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-top: 15px;
+}
+
+/* AR Scene */
+.ar-scene {
+  width: 100%;
+  height: 100%;
+}
+
+.a-scene {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Instructions Panel */
+.instructions-panel {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.step-indicator {
+  margin-bottom: 25px;
+}
+
+.current-step {
+  display: block;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ff6b6b, #ee5a24);
+  transition: width 0.3s ease;
+}
+
+.current-instruction {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  border-left: 5px solid #ff6b6b;
+}
+
+.current-instruction h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.current-instruction p {
+  color: #555;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Controls */
+.step-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.btn-step, .btn-audio {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-step {
+  background: #6c757d;
+  color: white;
+  flex: 1;
+}
+
+.btn-step:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-step:not(:disabled):hover {
+  background: #5a6268;
+}
+
+.btn-audio {
+  background: #3498db;
+  color: white;
+  flex: 2;
+}
+
+.btn-audio:hover {
+  background: #2980b9;
+}
+
+/* Steps List */
+.steps-list {
+  display: grid;
+  gap: 10px;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: 2px solid transparent;
+}
+
+.step-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.step-item.active {
+  border-color: #ff6b6b;
+  background: #fff5f5;
+}
+
+.step-number {
+  width: 35px;
+  height: 35px;
+  background: #ff6b6b;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.step-item.active .step-number {
+  background: #ee5a24;
+}
+
+.step-title {
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+/* Safety Notice */
+.safety-notice {
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 8px;
+  padding: 15px;
+  color: #856404;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ar-container {
+    height: 300px;
+  }
+  
+  .step-controls {
+    flex-direction: column;
+  }
+  
+  .btn-step, .btn-audio {
+    width: 100%;
+  }
+}

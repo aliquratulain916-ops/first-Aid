@@ -1,0 +1,72 @@
+/* Choking Module Specific Styles */
+.choking-module {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Victim Selection */
+.victim-selection {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.victim-selection h4 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.victim-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.victim-buttons button {
+  padding: 12px 25px;
+  border: 2px solid #ddd;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+  min-width: 200px;
+}
+
+.victim-buttons button.active {
+  background: #3498db;
+  color: white;
+  border-color: #3498db;
+  box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+}
+
+.victim-buttons button:hover:not(.active) {
+  border-color: #3498db;
+  transform: translateY(-2px);
+}
+
+/* Child Warning */
+.child-warning {
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 15px;
+  color: #856404;
+  font-size: 0.95rem;
+}
+
+/* Use same styles as CPR module for other elements */
+.module-header, .ar-container, .instructions-panel, 
+.action-buttons, .safety-notice {
+  /* Same styles as CPRModule.css */
+  /* Copy from ARModule.css */
+}
